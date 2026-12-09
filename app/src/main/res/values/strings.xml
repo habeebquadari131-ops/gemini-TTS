@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Gemini TalkBack TTS</string>
+    <string name="api_key_hint">Gemini API Key (from Google AI Studio)</string>
+    <string name="voice_label">Default Voice (English India / US)</string>
+    <string name="model_label">Gemini TTS Model</string>
+    <string name="save_button">Save Settings</string>
+    <string name="test_button">Test Selected Voice</string>
+    <string name="open_tts_settings">Open Android TTS Settings</string>
+</resources>
